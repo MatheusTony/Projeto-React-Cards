@@ -1,0 +1,69 @@
+body {
+  background-color: #1a1a1a;
+  color: white; /* Para o texto ser visível no fundo preto */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilo para o título principal */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #00bcd4; /* Uma cor para destacar o título */
+}
+
+/* Estilo para o container dos cards */
+.cards-container {
+  display: flex;
+  flex-direction: column; /* Coloca os cards um embaixo do outro */
+  align-items: center; /* Centraliza os cards */
+  gap: 30px; /* Espaçamento entre os cards */
+  padding: 20px;
+}
+
+/* Estilo individual do card */
+.card-item {
+  background-color: #1a1a1a;
+  border: 1px solid #555;
+  padding: 20px;
+  margin: 0;
+  border-radius: 8px;
+  width: 300px; /* Largura fixa para os cards */
+  height: 350px; /* Adicione esta propriedade com um valor fixo */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.card-item h2 {
+  color: #00bcd4;
+  margin-top: 0;
+}
+
+.card-item p {
+  margin: 5px 0;
+}
+
+.card-item a {
+  color: #64b5f6; /* Cor do link */
+  text-decoration: none;
+}
+
+.card-item a:hover {
+  text-decoration: underline;
+}
+
+.card-image{
+  width: 100%; /* A imagem vai tentar ocupar 100% da largura do card */
+  max-width: 150px; /* Definindo um limite máximo para não ficar enorme */
+  height: 150px; /* Mantém a altura igual à largura para ser um círculo */
+  border-radius: 50%; /* Deixa a imagem redonda */
+  object-fit: cover; /* Evita que a imagem seja distorcida */
+  margin: 0 auto 15px auto; /* Centraliza a imagem horizontalmente e dá espaço embaixo */
+  display: block; /* Essencial para que `margin: auto` funcione */
+  border: 2px solid #010f10; /* Borda da imagem */
+}
+
+.card-principal {
+  height: 350px;
+}
