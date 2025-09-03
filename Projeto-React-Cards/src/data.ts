@@ -21,7 +21,7 @@ export const alunos: CardData[] = [
     nome: "Gabriel Lopes Nascimento",
     idade: "20",
     cidade: "Palmas-TO",
-    github: "https://github.com/colega1",
+    github: "https://github.com/GabrielLopes930",
     imagemUrl:"/src/assets/imagemGabriel.jpg",
   },
   {
@@ -29,7 +29,7 @@ export const alunos: CardData[] = [
     nome: "Magno Vinicius Coelho Lima",
     idade: "20",
     cidade: "Palmas-TO",
-    github: "https://github.com/colega1",
+    github: "https://github.com/conde1212rwer",
     imagemUrl:"/src/assets/imagemMagno.jpg",
 
   }
